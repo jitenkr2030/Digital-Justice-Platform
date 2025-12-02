@@ -1,0 +1,237 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+  * {
+    @apply border-neutral-800;
+  }
+  
+  html {
+    @apply bg-neutral-1000 text-neutral-100;
+  }
+  
+  body {
+    @apply bg-neutral-1000 text-neutral-100;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-neutral-900;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-neutral-800 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-neutral-700;
+  }
+}
+
+@layer components {
+  /* Button Components */
+  .btn-primary {
+    @apply bg-primary-500 text-white px-4 py-2 rounded-lg font-medium transition-all duration-200 hover:bg-primary-600 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-opacity-50;
+  }
+  
+  .btn-secondary {
+    @apply bg-neutral-800 text-neutral-100 px-4 py-2 rounded-lg font-medium transition-all duration-200 hover:bg-neutral-700 focus:outline-none focus:ring-2 focus:ring-neutral-600;
+  }
+  
+  .btn-danger {
+    @apply bg-error-500 text-white px-4 py-2 rounded-lg font-medium transition-all duration-200 hover:bg-error-600 focus:outline-none focus:ring-2 focus:ring-error-500 focus:ring-opacity-50;
+  }
+  
+  .btn-success {
+    @apply bg-success-500 text-white px-4 py-2 rounded-lg font-medium transition-all duration-200 hover:bg-success-600 focus:outline-none focus:ring-2 focus:ring-success-500 focus:ring-opacity-50;
+  }
+  
+  /* Input Components */
+  .input-field {
+    @apply w-full bg-neutral-900 border border-neutral-800 rounded-lg px-4 py-3 text-neutral-100 placeholder-neutral-400 focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-opacity-20 transition-all duration-200;
+  }
+  
+  .input-field:focus {
+    @apply shadow-focus;
+  }
+  
+  /* Card Components */
+  .card {
+    @apply bg-neutral-900 border border-neutral-800 rounded-lg p-6 transition-all duration-200;
+  }
+  
+  .card:hover {
+    @apply bg-neutral-800 shadow-hover;
+  }
+  
+  /* Status Badge Components */
+  .status-pending {
+    @apply bg-warning-500/10 text-warning-500 border border-warning-500/20 px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .status-resolved {
+    @apply bg-success-500/10 text-success-500 border border-success-500/20 px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .status-in-progress {
+    @apply bg-info-500/10 text-info-500 border border-info-500/20 px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .status-rejected {
+    @apply bg-error-500/10 text-error-500 border border-error-500/20 px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  /* Case Type Badges */
+  .case-criminal {
+    @apply bg-error-500/10 text-error-500 border border-error-500/20 px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .case-civil {
+    @apply bg-info-500/10 text-info-500 border border-info-500/20 px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  /* Layout Components */
+  .sidebar {
+    @apply bg-neutral-900 border-r border-neutral-800 w-60 flex-shrink-0;
+  }
+  
+  .main-content {
+    @apply flex-1 min-w-0 bg-neutral-1000;
+  }
+  
+  .page-container {
+    @apply max-w-7xl mx-auto p-6 space-y-6;
+  }
+  
+  /* Dashboard Grid */
+  .dashboard-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6;
+  }
+  
+  /* Table Styles */
+  .table-container {
+    @apply bg-neutral-900 border border-neutral-800 rounded-lg overflow-hidden;
+  }
+  
+  .table-header {
+    @apply bg-neutral-800 px-6 py-4 text-left text-sm font-medium text-neutral-100;
+  }
+  
+  .table-row {
+    @apply border-t border-neutral-800 hover:bg-neutral-800/50 transition-colors duration-150;
+  }
+  
+  .table-cell {
+    @apply px-6 py-4 text-sm text-neutral-100;
+  }
+  
+  /* Loading Animation */
+  .loading-spinner {
+    @apply inline-block w-4 h-4 border-2 border-current border-r-transparent rounded-full animate-spin;
+  }
+  
+  /* Blockchain Verification */
+  .blockchain-verified {
+    @apply text-success-500;
+  }
+  
+  .blockchain-unverified {
+    @apply text-error-500;
+  }
+  
+  /* Glow Effects */
+  .glow-focus {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.4);
+  }
+  
+  .glow-hover {
+    box-shadow: 0 0 24px -4px rgba(59, 130, 246, 0.15);
+  }
+  
+  /* File Upload Zone */
+  .upload-zone {
+    @apply border-2 border-dashed border-neutral-600 rounded-lg p-8 text-center transition-all duration-200;
+  }
+  
+  .upload-zone:hover {
+    @apply border-primary-500 bg-primary-500/5;
+  }
+  
+  .upload-zone.drag-over {
+    @apply border-primary-500 bg-primary-500/10;
+  }
+}
+
+@layer utilities {
+  /* Text Utilities */
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary-400 to-primary-600 bg-clip-text text-transparent;
+  }
+  
+  /* Animation Utilities */
+  .animate-fade-in {
+    @apply animate-fade-in;
+  }
+  
+  .animate-slide-up {
+    @apply animate-slide-up;
+  }
+  
+  /* Spacing Utilities */
+  .space-card {
+    @apply space-y-4;
+  }
+  
+  /* Flex Utilities */
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+  
+  .flex-between {
+    @apply flex items-center justify-between;
+  }
+  
+  /* Hover Effects */
+  .hover-lift {
+    @apply transition-transform duration-200 hover:-translate-y-1;
+  }
+}
+
+/* Custom animations for enhanced UX */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(59, 130, 246, 0.5);
+  }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s infinite;
+}
+
+/* Focus ring improvements */
+*:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+/* Selection styles */
+::selection {
+  @apply bg-primary-500/30;
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

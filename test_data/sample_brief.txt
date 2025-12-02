@@ -1,0 +1,53 @@
+
+        IN THE UNITED STATES DISTRICT COURT
+        FOR THE NORTHERN DISTRICT OF CALIFORNIA
+        
+        JOHN DOE,                    )
+        Plaintiff,                  )
+                                    )   Case No. 3:24-cv-00001
+        v.                          )
+                                    )
+        ABC CORPORATION,            )
+        Defendant.                  )
+        
+                    MEMORANDUM IN SUPPORT OF MOTION FOR SUMMARY JUDGMENT
+        
+        I. INTRODUCTION
+        
+        Plaintiff John Doe respectfully submits this memorandum in support of his Motion 
+        for Summary Judgment pursuant to Federal Rule of Civil Procedure 56.
+        
+        II. STATEMENT OF FACTS
+        
+        On January 15, 2023, Plaintiff was employed by Defendant ABC Corporation as a 
+        Software Developer. During his employment, Plaintiff developed innovative software 
+        solutions that generated significant revenue for the Company.
+        
+        III. LEGAL STANDARD
+        
+        Summary judgment is appropriate when there is no genuine dispute as to any material 
+        fact and the movant is entitled to judgment as a matter of law. Fed. R. Civ. P. 56(a).
+        
+        IV. ARGUMENT
+        
+        A. No Genuine Dispute of Material Fact Exists
+        
+        The material facts in this case are undisputed. Plaintiff was employed by Defendant 
+        from January 15, 2023, to March 30, 2023. During this period, Plaintiff developed 
+        software code that is the subject of this dispute.
+        
+        B. Plaintiff Is Entitled to Judgment as a Matter of Law
+        
+        Under California Labor Code section 2866, an employee who develops intellectual 
+        property during employment owns such property unless there is a written agreement 
+        to the contrary.
+        
+        V. CONCLUSION
+        
+        For the foregoing reasons, Plaintiff respectfully requests that this Court grant 
+        his Motion for Summary Judgment.
+        
+        Respectfully submitted,
+        
+        [Attorney Signature]
+        

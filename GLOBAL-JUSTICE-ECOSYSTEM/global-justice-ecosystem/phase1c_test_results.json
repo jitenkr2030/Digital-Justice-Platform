@@ -1,0 +1,61 @@
+{
+  "total_tests": 9,
+  "passed_tests": 8,
+  "failed_tests": 1,
+  "test_details": [
+    {
+      "test_name": "Judgment Generation",
+      "success": true,
+      "message": "Generated judgment: judg_test_case_001_1764647767",
+      "timestamp": "2025-12-02T11:56:07.223061"
+    },
+    {
+      "test_name": "Risk Assessment",
+      "success": true,
+      "message": "Risk level: moderate",
+      "timestamp": "2025-12-02T11:56:07.223300"
+    },
+    {
+      "test_name": "Legal Database Search",
+      "success": true,
+      "message": "Found 0 results from 2 sources",
+      "timestamp": "2025-12-02T11:56:07.301957"
+    },
+    {
+      "test_name": "Research Session Creation",
+      "success": true,
+      "message": "Session: session_20251202_115607",
+      "timestamp": "2025-12-02T11:56:07.302038"
+    },
+    {
+      "test_name": "Research Task 1",
+      "success": true,
+      "message": "Task completed successfully",
+      "timestamp": "2025-12-02T11:56:07.302107"
+    },
+    {
+      "test_name": "Research Task 2",
+      "success": true,
+      "message": "Task completed successfully",
+      "timestamp": "2025-12-02T11:56:07.302139"
+    },
+    {
+      "test_name": "Research Task 3",
+      "success": true,
+      "message": "Task completed successfully",
+      "timestamp": "2025-12-02T11:56:07.302197"
+    },
+    {
+      "test_name": "Research Session Status",
+      "success": true,
+      "message": "Session has 6 tasks",
+      "timestamp": "2025-12-02T11:56:07.302214"
+    },
+    {
+      "test_name": "Phase 1C Integration",
+      "success": false,
+      "message": "-1 Phase 1C capabilities missing",
+      "timestamp": "2025-12-02T11:56:07.302274"
+    }
+  ]
+}

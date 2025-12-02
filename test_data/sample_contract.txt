@@ -1,0 +1,36 @@
+
+        EMPLOYMENT AGREEMENT
+        
+        This Employment Agreement ("Agreement") is entered into on January 1, 2024, 
+        between ABC Corporation ("Company") and John Smith ("Employee").
+        
+        WHEREAS, Company desires to employ Employee in the capacity of Software Developer;
+        WHEREAS, Employee has the qualifications and experience necessary for this position;
+        
+        NOW, THEREFORE, in consideration of the mutual covenants contained herein, 
+        the parties agree as follows:
+        
+        1. EMPLOYMENT TERM
+        Employee shall be employed for an indefinite term commencing on January 1, 2024.
+        
+        2. DUTIES AND RESPONSIBILITIES
+        Employee shall perform duties including but not limited to software development, 
+        system analysis, and project management as directed by Company.
+        
+        3. COMPENSATION
+        Employee shall receive an annual salary of $100,000, payable in accordance 
+        with Company's standard payroll practices.
+        
+        4. CONFIDENTIALITY
+        Employee agrees to maintain strict confidentiality of Company trade secrets 
+        and proprietary information.
+        
+        5. TERMINATION
+        This agreement may be terminated by either party upon thirty (30) days written notice.
+        
+        IN WITNESS WHEREOF, the parties have executed this Agreement on the date first written above.
+        
+        ABC Corporation                    John Smith
+        CEO: Jane Doe                      Employee
+        Date: January 1, 2024             Date: January 1, 2024
+        

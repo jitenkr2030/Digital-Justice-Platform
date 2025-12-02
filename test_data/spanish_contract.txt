@@ -1,0 +1,26 @@
+
+        CONTRATO DE EMPLEO
+        
+        Este Contrato de Empleo ("Contrato") se celebra el 1 de enero de 2024, 
+        entre ABC Corporation ("Empresa") y Juan Pérez ("Empleado").
+        
+        CONSIDERANDO, que la Empresa desea emplear al Empleado como Desarrollador de Software;
+        CONSIDERANDO, que el Empleado tiene las calificaciones necesarias;
+        
+        POR LO TANTO, las partes acuerdan lo siguiente:
+        
+        1. EMPLEO
+        El Empleado será empleado por tiempo indefinido a partir del 1 de enero de 2024.
+        
+        2. DEBERES
+        El Empleado realizará tareas incluyendo desarrollo de software y análisis de sistemas.
+        
+        3. COMPENSACIÓN
+        El Empleado recibirá un salario anual de $100,000.
+        
+        4. CONFIDENCIALIDAD
+        El Empleado acuerda mantener la confidencialidad de la información comercial secreta.
+        
+        5. TERMINACIÓN
+        Cualquiera de las partes puede terminar este contrato con 30 días de aviso por escrito.
+        

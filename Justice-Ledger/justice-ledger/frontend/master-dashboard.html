@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 JUSTICELEDGER OS - Master Control Dashboard</title>
+    <link rel="stylesheet" href="../styles/master-dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-left">
+                <div class="logo-section">
+                    <div class="logo-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>JUSTICELEDGER OS</h1>
+                        <span>World's First Blockchain Justice Platform</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="header-center">
+                <div class="status-bar">
+                    <div class="status-item">
+                        <i class="fas fa-link"></i>
+                        <span>Blockchain</span>
+                        <div class="status-indicator active" id="blockchainStatus"></div>
+                    </div>
+                    <div class="status-item">
+                        <i class="fas fa-brain"></i>
+                        <span>AI Engine</span>
+                        <div class="status-indicator active" id="aiStatus"></div>
+                    </div>
+                    <div class="status-item">
+                        <i class="fas fa-server"></i>
+                        <span>API Gateway</span>
+                        <div class="status-indicator active" id="apiStatus"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="header-right">
+                <div class="user-section">
+                    <div class="user-info">
+                        <span class="user-name">Admin Controller</span>
+                        <span class="user-role">System Administrator</span>
+                    </div>
+                    <div class="user-avatar">SA</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- All 20 Modules Grid -->
+            <section class="modules-section">
+                <h2 class="section-title">
+                    <i class="fas fa-cogs"></i>
+                    All 20 Justice Modules - Live Status
+                </h2>
+                
+                <div class="modules-grid" id="modulesGrid">
+                    <!-- Module cards will be populated by JavaScript -->
+                </div>
+            </section>
+
+            <!-- System Architecture -->
+            <section class="architecture-section">
+                <h2 class="section-title">
+                    <i class="fas fa-network-wired"></i>
+                    System Architecture
+                </h2>
+                
+                <div class="architecture-diagram">
+                    <div class="arch-layer">
+                        <div class="layer-title">Layer 3: Applications</div>
+                        <div class="layer-apps">
+                            <div class="app-card">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Police Dashboard</span>
+                            </div>
+                            <div class="app-card">
+                                <i class="fas fa-gavel"></i>
+                                <span>Court Interface</span>
+                            </div>
+                            <div class="app-card">
+                                <i class="fas fa-briefcase"></i>
+                                <span>Lawyer Portal</span>
+                            </div>
+                            <div class="app-card">
+                                <i class="fas fa-users"></i>
+                                <span>Citizen Portal</span>
+                            </div>
+                            <div class="app-card">
+                                <i class="fas fa-vial"></i>
+                                <span>Forensic Lab</span>
+                            </div>
+                            <div class="app-card">
+                                <i class="fas fa-building"></i>
+                                <span>Prison Module</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-layer">
+                        <div class="layer-title">Layer 2: AI Engine</div>
+                        <div class="layer-services">
+                            <div class="service-card">NLP Case Summarizer</div>
+                            <div class="service-card">Fraud Detection</div>
+                            <div class="service-card">Legal Recommendation</div>
+                            <div class="service-card">Document Classifier</div>
+                            <div class="service-card">Pattern Recognition</div>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-layer">
+                        <div class="layer-title">Layer 1: Blockchain Fabric</div>
+                        <div class="layer-blocks">
+                            <div class="block-card">Evidence Blocks</div>
+                            <div class="block-card">Case Blocks</div>
+                            <div class="block-card">Identity Blocks</div>
+                            <div class="block-card">Access Control</div>
+                            <div class="block-card">Private Channels</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Real-time Statistics -->
+            <section class="stats-section">
+                <h2 class="section-title">
+                    <i class="fas fa-chart-line"></i>
+                    Live System Statistics
+                </h2>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" id="activeCases">0</div>
+                            <div class="stat-label">Active Cases</div>
+                            <div class="stat-change" id="casesChange">+0 today</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" id="blockchainTxs">0</div>
+                            <div class="stat-label">Blockchain Transactions</div>
+                            <div class="stat-change" id="txsChange">+0 today</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" id="evidenceTokens">0</div>
+                            <div class="stat-label">Evidence Tokens</div>
+                            <div class="stat-change" id="evidenceChange">+0 today</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" id="avgProcessingTime">0</div>
+                            <div class="stat-label">Avg Processing (hours)</div>
+                            <div class="stat-change" id="timeChange">-0% this week</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cross-Module Integration Dashboard -->
+            <section class="integration-section">
+                <h2 class="section-title">
+                    <i class="fas fa-project-diagram"></i>
+                    Cross-Module Integration Status
+                </h2>
+                
+                <div class="integration-grid" id="integrationGrid">
+                    <div class="integration-node" data-module="police">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Police Module</h3>
+                        <div class="node-status">
+                            <div class="status-indicator active"></div>
+                            <span>Online</span>
+                        </div>
+                        <div class="node-metrics">
+                            <div class="metric">Active FIRs: <span id="activeFIRs">0</span></div>
+                            <div class="metric">Pending Cases: <span id="pendingCases">0</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="integration-node" data-module="court">
+                        <i class="fas fa-gavel"></i>
+                        <h3>Court Module</h3>
+                        <div class="node-status">
+                            <div class="status-indicator active"></div>
+                            <span>Online</span>
+                        </div>
+                        <div class="node-metrics">
+                            <div class="metric">Pending Hearings: <span id="pendingHearings">0</span></div>
+                            <div class="metric">Judgements: <span id="judgements">0</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="integration-node" data-module="forensic">
+                        <i class="fas fa-vial"></i>
+                        <h3>Forensic Lab</h3>
+                        <div class="node-status">
+                            <div class="status-indicator active"></div>
+                            <span>Online</span>
+                        </div>
+                        <div class="node-metrics">
+                            <div class="metric">Pending Tests: <span id="pendingTests">0</span></div>
+                            <div class="metric">Completed: <span id="completedTests">0</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="integration-node" data-module="prison">
+                        <i class="fas fa-building"></i>
+                        <h3>Prison Module</h3>
+                        <div class="node-status">
+                            <div class="status-indicator active"></div>
+                            <span>Online</span>
+                        </div>
+                        <div class="node-metrics">
+                            <div class="metric">Current Inmates: <span id="currentInmates">0</span></div>
+                            <div class="metric">Pending Transfers: <span id="pendingTransfers">0</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="integration-node" data-module="ai">
+                        <i class="fas fa-brain"></i>
+                        <h3>AI Engine</h3>
+                        <div class="node-status">
+                            <div class="status-indicator active"></div>
+                            <span>Online</span>
+                        </div>
+                        <div class="node-metrics">
+                            <div class="metric">Queries/Hour: <span id="aiQueries">0</span></div>
+                            <div class="metric">Accuracy: <span id="aiAccuracy">98.5%</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="integration-node" data-module="blockchain">
+                        <i class="fas fa-link"></i>
+                        <h3>Blockchain Network</h3>
+                        <div class="node-status">
+                            <div class="status-indicator active"></div>
+                            <span>Online</span>
+                        </div>
+                        <div class="node-metrics">
+                            <div class="metric">Peers: <span id="networkPeers">4</span></div>
+                            <div class="metric">Blocks: <span id="totalBlocks">0</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../js/master-dashboard.js"></script>
+</body>
+</html>

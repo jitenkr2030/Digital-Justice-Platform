@@ -1,0 +1,37 @@
+{
+  "name": "justice-ledger-backend",
+  "version": "1.0.0",
+  "description": "JUSTICELEDGER OS - Production Backend API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.5.0",
+    "multer": "^1.4.4",
+    "sharp": "^0.32.5",
+    "node-cron": "^3.0.2",
+    "socket.io": "^4.7.2",
+    "winston": "^3.10.0",
+    "joi": "^17.9.2",
+    "dotenv": "^16.3.1",
+    "axios": "^1.5.0",
+    "uuid": "^9.0.0",
+    "moment": "^2.29.4",
+    "crypto": "^1.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.6.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
